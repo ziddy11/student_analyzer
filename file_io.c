@@ -1,6 +1,9 @@
 #include <stdio.h>
 #include "student.h"
 
+
+
+
 int read_students(const char *filename, Student stu[], int *n)
 {
     FILE *fp = fopen(filename, "r");
